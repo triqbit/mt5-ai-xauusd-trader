@@ -30,7 +30,7 @@ pytest-mock==3.17.0
 python-telegram-bot==22.8
 fastapi==0.165.0
 requests==2.34.2
-httpx==0.28.1
+httpx==0.29.0
 structlog==26.1.0
 rich==15.0.0
 gymnasium==1.4.0
