@@ -58,7 +58,7 @@ dependencies = [
 dev = [
     "pre-commit==4.7.0",
     "ruff==0.17.8",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "pip-audit",
 ]
 test = [
