@@ -59,7 +59,7 @@ ruff==0.17.8
 mypy==2.5.0
 
 # ── Utilities ───────────────────────────────────────────────
-python-socketio==5.19.0
+python-socketio==5.20.0
 python-dateutil==4.0.0
 pytz==2026.6
 click==8.5.1
